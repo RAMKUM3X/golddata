@@ -3,49 +3,16 @@
     {
       "date": "2026-12-03",
       "morning": {
-        "updated": "2026-12-03T04:32:02",
-        "comex": 118.51,
-        "usdinr": 92.97,
-        "comex_inr_999": 11018,
-        "india_rate_999": 13151.65
+        "updated": "2026-12-03T10:58:09",
+        "comex": 118.21,
+        "usdinr": 92.76,
+        "comex_inr_999": 10966,
+        "india_rate_999": 13089.19
       },
       "post_11am": null
-    },
-    {
-      "date": "2026-12-02",
-      "morning": {
-        "updated": "2026-12-02T05:41:34",
-        "comex": 116.57,
-        "usdinr": 92.49,
-        "comex_inr_999": 10782,
-        "india_rate_999": 12869.72
-      },
-      "post_11am": null
-    },
-    {
-      "date": "2026-12-01",
-      "morning": null,
-      "post_11am": {
-        "updated": "2026-12-01T23:17:25",
-        "comex": 116.71,
-        "usdinr": 92.49,
-        "comex_inr_999": 10794,
-        "india_rate_999": 12884.63
-      }
-    },
-    {
-      "date": "2026-11-30",
-      "morning": null,
-      "post_11am": {
-        "updated": "2026-11-30T22:49:02",
-        "comex": 117.68,
-        "usdinr": 92.29,
-        "comex_inr_999": 10861,
-        "india_rate_999": 12963.73
-      }
     }
   ],
   "version": "2026V1",
   "server_date": "2026-12-03",
-  "updated": "2026-12-03T04:32:02"
+  "updated": "2026-12-03T10:58:09"
 }
