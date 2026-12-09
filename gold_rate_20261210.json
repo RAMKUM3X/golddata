@@ -1,6 +1,17 @@
 {
   "market": [
     {
+      "date": "2026-12-10",
+      "morning": {
+        "updated": "2026-12-10T00:48:06",
+        "comex": 120.76,
+        "usdinr": 92.43,
+        "comex_inr_999": 11162,
+        "india_rate_999": 13323.14
+      },
+      "post_11am": null
+    },
+    {
       "date": "2026-12-09",
       "morning": null,
       "post_11am": {
@@ -24,6 +35,6 @@
     }
   ],
   "version": "2026V1",
-  "server_date": "2026-12-09",
-  "updated": "2026-12-09T18:43:10"
+  "server_date": "2026-12-10",
+  "updated": "2026-12-10T00:48:06"
 }
