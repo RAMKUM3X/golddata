@@ -4,26 +4,15 @@
       "date": "2026-12-23",
       "morning": null,
       "post_11am": {
-        "updated": "2026-12-23T13:06:30",
-        "comex": 116.28,
-        "usdinr": 92.82,
-        "comex_inr_999": 10794,
-        "india_rate_999": 12883.91
-      }
-    },
-    {
-      "date": "2026-12-22",
-      "morning": null,
-      "post_11am": {
-        "updated": "2026-12-22T18:24:55",
-        "comex": 115.71,
-        "usdinr": 92.79,
-        "comex_inr_999": 10736,
-        "india_rate_999": 12815.67
+        "updated": "2026-12-23T18:06:06",
+        "comex": 116.32,
+        "usdinr": 92.85,
+        "comex_inr_999": 10800,
+        "india_rate_999": 12891.32
       }
     }
   ],
   "version": "2026V1",
   "server_date": "2026-12-23",
-  "updated": "2026-12-23T13:06:30"
+  "updated": "2026-12-23T18:06:06"
 }
