@@ -4,15 +4,15 @@
       "date": "2026-12-28",
       "morning": null,
       "post_11am": {
-        "updated": "2026-12-28T14:03:58",
-        "comex": 116.1,
-        "usdinr": 93.47,
-        "comex_inr_999": 10852,
-        "india_rate_999": 12953.69
+        "updated": "2026-12-28T20:14:40",
+        "comex": 115.72,
+        "usdinr": 93.48,
+        "comex_inr_999": 10818,
+        "india_rate_999": 12912.41
       }
     }
   ],
   "version": "2026V1",
   "server_date": "2026-12-28",
-  "updated": "2026-12-28T14:03:58"
+  "updated": "2026-12-28T20:14:40"
 }
